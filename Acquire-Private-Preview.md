@@ -1,0 +1,2 @@
+The extension is currently in private preview, until Microsoft accepts it for the public marketplace.
+Please open a GitHub issue requesting the extension to be made available for your azure devops account. (Online only)
